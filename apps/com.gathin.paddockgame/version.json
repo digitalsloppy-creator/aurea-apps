@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "tamano": 28721208,
-  "sha256": "707f7eb6717ad2c40550c7cb665caaad0e505958c030a8583d00665a1930eb30",
-  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.1/paddockgame-0.1.apk",
-  "notas": "Primera versión: contrarreloj, 4 circuitos y 11 pilotos."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "tamano": 139454229,
+  "sha256": "83ce4d14a167642d16a0297ed220c4243f15da965f2ac9dc2316b72024319b6d",
+  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.5/paddockgame-0.5.apk",
+  "notas": "Tutorial, tiempos que se envían solos, canciones nuevas, la CBR de Juanma con sus pegatinas, guantes nuevos y moto a elegir para practicar."
 }
