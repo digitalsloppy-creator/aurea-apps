@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "tamano": 141318076,
-  "sha256": "a4863dbd3f505cae847d2061b2f48ccc0f47dc77501178a8e43118bcf6d7319e",
-  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.8/paddockgame-0.8.apk",
-  "notas": "Campeonato con puntos, salida lanzada y desde boxes, repeticiones compartidas, menús nuevos, pausa de verdad y sonido de moto real (necesita Paddock 2.2)."
+  "versionCode": 9,
+  "versionName": "0.9",
+  "tamano": 141320988,
+  "sha256": "4e2fa93b07e3a337197b822c5e11a10db6304125ff77177e3e1e955d41ab961e",
+  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.9/paddockgame-0.9.apk",
+  "notas": "Los demás pilotos ya no van a tirones y el juego va más suave con toda la parrilla. Sombras más ligeras."
 }
