@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "tamano": 141320988,
-  "sha256": "4e2fa93b07e3a337197b822c5e11a10db6304125ff77177e3e1e955d41ab961e",
-  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.9/paddockgame-0.9.apk",
-  "notas": "Los demás pilotos ya no van a tirones y el juego va más suave con toda la parrilla. Sombras más ligeras."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "tamano": 141355099,
+  "sha256": "57a440dab0b4c70637b5117e94ad7162e5f891bbd173305bf2bfd21dfa3dbfb7",
+  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.10/paddockgame-0.10.apk",
+  "notas": "Lusail de noche con focos · Frenada más suave y puntas reales (265 las 600, 290 la CBR 1000) · Montañas fuera de la pista · Cada tiempo marcado AR (arcade) o RE (realista) · Desde ahora el propio juego te pone las versiones nuevas"
 }
