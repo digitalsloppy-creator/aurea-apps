@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "tamano": 140469658,
-  "sha256": "9f28b617e560edcb9983c97d1fdac44ce1033c75c17f0f3850321a3a472eca3c",
-  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.6/paddockgame-0.6.apk",
-  "notas": "Cartel de pista con las vueltas, LAST LAP y bandera a cuadros. Los rivales corren sus tiempos reales. Menos pérdida de potencia tumbado. Con mando, una maneta que hace gas y freno. Los tiempos se envían solos mientras juegas (necesita Paddock 2.0)."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "tamano": 141318076,
+  "sha256": "a4863dbd3f505cae847d2061b2f48ccc0f47dc77501178a8e43118bcf6d7319e",
+  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.8/paddockgame-0.8.apk",
+  "notas": "Campeonato con puntos, salida lanzada y desde boxes, repeticiones compartidas, menús nuevos, pausa de verdad y sonido de moto real (necesita Paddock 2.2)."
 }
