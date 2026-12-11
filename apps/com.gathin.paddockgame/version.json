@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "tamano": 123496325,
-  "sha256": "edb6c675acd00ff39a26baf92f6eeece13b7ee91e3663d66e615e9e9c303493a",
-  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.11/paddockgame-0.11.apk",
-  "notas": "Tiempos y campeonato empiezan de cero. Nueva clasificación, vuelta de honor del ganador, sprint o carrera en modo libre y todos con tu mismo modelo de moto. Instala también Paddock 2.5 para compartir tiempos."
+  "versionCode": 12,
+  "versionName": "0.12",
+  "tamano": 123497753,
+  "sha256": "23f12006f17b05e8f3f2d2f9760339af543fa19c14eeb8457746a1cbd00b4e70",
+  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.12/paddockgame-0.12.apk",
+  "notas": "Los rivales ruedan según sus tiempos reales donde los hay. Arreglada la repetición desde Tiempos. Sin Paddock se elige piloto libremente."
 }
