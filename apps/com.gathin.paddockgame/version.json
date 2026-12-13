@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12",
-  "tamano": 123497753,
-  "sha256": "23f12006f17b05e8f3f2d2f9760339af543fa19c14eeb8457746a1cbd00b4e70",
-  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.12/paddockgame-0.12.apk",
-  "notas": "Los rivales ruedan según sus tiempos reales donde los hay. Arreglada la repetición desde Tiempos. Sin Paddock se elige piloto libremente."
+  "versionCode": 13,
+  "versionName": "0.13",
+  "tamano": 176944144,
+  "sha256": "36b4f71d397e4540166685af0947dad044f2f5807e4a420926bb42c42b0cf6fd",
+  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.13/paddockgame-0.13.apk",
+  "notas": "Joe Bar Team: mejor rendimiento, el móvil se calienta menos y nueva interfaz de carrera (mapa, marcador tipo tele y tiempos). Nueva entrada, nombre y logotipo."
 }
