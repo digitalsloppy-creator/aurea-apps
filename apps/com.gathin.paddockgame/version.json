@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "0.14",
-  "tamano": 176946272,
-  "sha256": "d20eb2c256ba115c15a18545dfb4963e29242d9bb654f44737e3220b09dddaf7",
-  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.14/paddockgame-0.14.apk",
-  "notas": "Menos calentamiento y menos batería: en carrera va a 30 imágenes por segundo (se puede subir en Ajustes → Conducción). Botón para activar los avisos de versiones nuevas y corregido el falso «se cerró de golpe» al actualizar."
+  "versionCode": 15,
+  "versionName": "0.15",
+  "tamano": 227323040,
+  "sha256": "7a684bc37815ae2439c7d944caab26941984199ac7ce735873d1647f1886f70b",
+  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.15/paddockgame-0.15.apk",
+  "notas": "Trayectoria: tu temporada contra todos, con fines de semana de MotoGP. Menús en 3D, elegir piloto y moto, 7 cámaras, motos y pilotos nuevos y música al mismo volumen. Un piloto, un móvil (actualiza también Paddock). La descarga es grande: mejor con wifi."
 }
