@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13",
-  "tamano": 176944144,
-  "sha256": "36b4f71d397e4540166685af0947dad044f2f5807e4a420926bb42c42b0cf6fd",
-  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.13/paddockgame-0.13.apk",
-  "notas": "Joe Bar Team: mejor rendimiento, el móvil se calienta menos y nueva interfaz de carrera (mapa, marcador tipo tele y tiempos). Nueva entrada, nombre y logotipo."
+  "versionCode": 14,
+  "versionName": "0.14",
+  "tamano": 176946272,
+  "sha256": "d20eb2c256ba115c15a18545dfb4963e29242d9bb654f44737e3220b09dddaf7",
+  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.14/paddockgame-0.14.apk",
+  "notas": "Menos calentamiento y menos batería: en carrera va a 30 imágenes por segundo (se puede subir en Ajustes → Conducción). Botón para activar los avisos de versiones nuevas y corregido el falso «se cerró de golpe» al actualizar."
 }
