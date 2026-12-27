@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.16",
-  "tamano": 227321357,
-  "sha256": "7a01e41f8f92d585f0833da2029527c7f07ebd1c15a8256e2b9c1d39031c01eb",
-  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.16/paddockgame-0.16.apk",
-  "notas": "Con mando, la pantalla queda limpia: marcha y velocidad abajo a la derecha y tu tarjeta de tiempos abajo a la izquierda."
+  "versionCode": 17,
+  "versionName": "0.17",
+  "tamano": 242703496,
+  "sha256": "b922f8a9a718b5d1e32e3abd0c6696da018e9864773824ace9d961833ec77cb9",
+  "url": "https://github.com/digitalsloppy-creator/aurea-apps/releases/download/paddockgame-v0.17/paddockgame-0.17.apk",
+  "notas": "Nueva moto y nuevo mono de Alejandro. Al cargar, ya se ve el circuito desde el aire. Mejoras y correcciones."
 }
